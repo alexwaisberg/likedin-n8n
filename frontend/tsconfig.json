@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+<<<<<<< HEAD
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
@@ -31,4 +32,14 @@
     "**/*.mts"
   ],
   "exclude": ["node_modules"]
+=======
+    "module": "commonjs",
+    "target": "ES2021",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": true,
+    "outDir": "./dist",
+    "skipLibCheck": true
+  }
+>>>>>>> 680c76eb00b8b25634dbde8777c4a42c67398d89
 }
